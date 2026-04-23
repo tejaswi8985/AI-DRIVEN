@@ -1,4 +1,4 @@
-# Big Data Web Server Log Analysis Project
+# Web Server Log Analysis Project
 
 ## Project Description
 
